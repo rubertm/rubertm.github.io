@@ -127,3 +127,40 @@ footer.footer .social-link {
 footer.footer .social-link:hover{
     background-color: rgba(20,20,20, .5);
 }
+/* Reconocimientos */
+.recognitions{
+    margin-top: 3em;
+    margin-bottom: 3em;
+}
+
+.recognition-card{
+    display: block;
+    height: 100%;
+    padding: 1.5rem;
+    border: 1px solid rgba(0,123,255,.25);
+    border-radius: .5rem;
+    color: #212529;
+    text-decoration: none;
+    transition: box-shadow .15s ease-in-out, transform .15s ease-in-out;
+}
+
+.recognition-card:hover{
+    color: #212529;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,.12);
+    transform: translateY(-2px);
+}
+
+.recognition-card h3{
+    font-size: 1.15rem;
+}
+
+.recognition-card p{
+    font-size: .95rem;
+    color: #6c757d;
+}
+
+.recognition-source{
+    font-size: .85rem;
+    color: var(--primary-font-color2);
+}
